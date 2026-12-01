@@ -1,6 +1,8 @@
 # aws-waste-proof
 
-Find unused AWS resources, clean them up, then check they are gone. One Python file, read-only.
+Find unused AWS resources and check your cleanup worked, for AWS users.
+
+The scan is one read-only Python file, and you delete the resources yourself.
 
 ## Try it (no AWS account needed)
 
