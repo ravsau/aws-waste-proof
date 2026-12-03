@@ -44,3 +44,5 @@ python3 waste.py compare before.json after.json                # 4. see what is 
 Version 0.1 is tested on made-up data only. Found a wrong result? Open an issue.
 
 Want this on a schedule, with no script to run? [Tell me here](https://github.com/ravsau/aws-waste-proof/issues/new?title=I+want+a+hosted+version).
+
+MIT license.
