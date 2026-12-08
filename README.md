@@ -4,17 +4,15 @@ Find unused AWS resources and check your cleanup worked, for AWS users.
 
 The scan is one read-only Python file, and you delete the resources yourself.
 
+![Output of waste.py demo: 4 resolved, 2 still open, 1 new, 0 unknown, with a table of each resource](demo.svg)
+
 ## Try it (no AWS account needed)
 
 ```bash
 git clone https://github.com/ravsau/aws-waste-proof && python3 aws-waste-proof/waste.py demo
 ```
 
-```text
-4 resolved, 2 still open, 1 new, 0 unknown
-```
-
-followed by a table of each resource. The demo uses made-up data.
+The demo uses made-up data and prints the output above.
 
 ## Use it on your account
 

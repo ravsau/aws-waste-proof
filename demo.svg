@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1093" height="577" viewBox="0 0 1093 577">
+<rect width="100%" height="100%" rx="10" fill="#0d1117"/>
+<circle cx="22" cy="20" r="6" fill="#ff5f56"/><circle cx="42" cy="20" r="6" fill="#ffbd2e"/><circle cx="62" cy="20" r="6" fill="#27c93f"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" xml:space="preserve">
+<text x="20" y="63" fill="#7ee787" font-weight="bold">$ python3 waste.py demo</text>
+<text x="20" y="101" fill="#79c0ff" font-weight="bold"># Before and after</text>
+<text x="20" y="139" fill="#f0f6fc" font-weight="bold">4 resolved, 2 still open, 1 new, 0 unknown</text>
+<text x="20" y="177" fill="#79c0ff" font-weight="bold">## Resolved</text>
+<text x="20" y="215" fill="#c9d1d9">| Check | Region | Resource | Evidence |</text>
+<text x="20" y="234" fill="#c9d1d9">|---|---|---|---|</text>
+<text x="20" y="253" fill="#c9d1d9">| gp2-volume | us-east-1 | `vol-gp2` | 100 GiB gp2 volume; compare gp3 price and performance |</text>
+<text x="20" y="272" fill="#c9d1d9">| idle-elastic-ip | us-east-1 | `eipalloc-idle` | Elastic IP with no association |</text>
+<text x="20" y="291" fill="#c9d1d9">| log-group-no-retention | us-east-1 | `/aws/lambda/demo` | no retention policy, 5.00 GiB stored |</text>
+<text x="20" y="310" fill="#c9d1d9">| unattached-volume | us-east-1 | `vol-loose` | 500 GiB gp3 volume in state &#x27;available&#x27; |</text>
+<text x="20" y="348" fill="#79c0ff" font-weight="bold">## Still open</text>
+<text x="20" y="386" fill="#c9d1d9">| Check | Region | Resource | Evidence |</text>
+<text x="20" y="405" fill="#c9d1d9">|---|---|---|---|</text>
+<text x="20" y="424" fill="#c9d1d9">| old-snapshot | us-east-1 | `snap-old` | started 2023-03-01, source volume size 200 GiB; check AMIs and backup rules before deleting |</text>
+<text x="20" y="443" fill="#c9d1d9">| stopped-instance-storage | us-east-1 | `i-stopped` | stopped instance still holds 1 EBS volume(s): vol-root |</text>
+<text x="20" y="481" fill="#79c0ff" font-weight="bold">## New</text>
+<text x="20" y="519" fill="#c9d1d9">| Check | Region | Resource | Evidence |</text>
+<text x="20" y="538" fill="#c9d1d9">|---|---|---|---|</text>
+<text x="20" y="557" fill="#c9d1d9">| unattached-volume | us-east-1 | `vol-new` | 20 GiB gp3 volume in state &#x27;available&#x27; |</text>
+</g>
+</svg>
