@@ -6,6 +6,12 @@ The scan is one read-only Python file, and you delete the resources yourself.
 
 ![Output of waste.py demo: 4 resolved, 2 still open, 1 new, 0 unknown, with a table of each resource](demo.svg)
 
+Or paste this into your coding agent:
+
+```text
+Clone https://github.com/ravsau/aws-waste-proof, read waste.py, scan my AWS account in us-east-1, and list what is unused. Do not delete anything.
+```
+
 ## Try it (no AWS account needed)
 
 ```bash
