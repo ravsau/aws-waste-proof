@@ -15,7 +15,7 @@ Clone https://github.com/ravsau/aws-waste-proof, read waste.py, scan my AWS acco
 ## Try it (no AWS account needed)
 
 ```bash
-git clone https://github.com/ravsau/aws-waste-proof && python3 aws-waste-proof/waste.py demo
+git clone https://github.com/ravsau/aws-waste-proof && cd aws-waste-proof && python3 waste.py demo
 ```
 
 The demo uses made-up data and prints the output above.
